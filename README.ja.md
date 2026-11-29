@@ -42,7 +42,9 @@
 
 数学者が普段数学を書くような形で Lean を使えないか、と思って始めたプロジェクトです。難しいのは単なる翻訳ではなく、二つの言語が表している数学的構造を理解することだと思っています。
 
-今は共通の数学的意味構造を持たせ、どちらの側からも編集できるようにしたいと考えています。まだ解決すべきことは多いです。
+今は共通の数学的意味構造を持たせ、どちらの側からも編集できるようにしたいと考えています。数学的対象の同一性、証明のスコープ、型と依存関係を通じて、通常の数学言語と Lean の証明を双方向に変換する方法を探っています。自動定理証明そのものを目的とするものではなく、まだ研究・開発の途中です。
+
+数学言語、Lean、型理論、エディタ設計に関心のある方の参加を歓迎します。数学的な例、理論についての議論、翻訳、バグ報告、コードへの貢献など、どのような形でも嬉しいです。Lean に詳しくなくても大丈夫です。
 
 [オンライン版](https://liangebra.github.io/leanduet/) / [研究ノート](https://github.com/Liangebra/leanduet/blob/main/docs/RESEARCH.md) / [議論](https://github.com/Liangebra/leanduet/discussions)
 
@@ -52,11 +54,15 @@
 
 **[Computational Metaknowledge](https://github.com/Liangebra/computational-metaknowledge)**
 
-計算可能性と、エージェントが何を知り得るかについての研究。 · [論文](https://github.com/Liangebra/computational-metaknowledge/blob/main/paper/ResearchReport.pdf)
+知識の計算可能性についての研究です。観測から事実が定まる条件、健全な証明書で覆える可知領域、他の観測者の無知を知ることの計算複雑性を扱います。研究報告書、一部の Lean 形式化、有限例の検証を収録しています。 · [論文](https://github.com/Liangebra/computational-metaknowledge/blob/main/paper/ResearchReport.pdf)
 
 **[リーマン予想のコミュニティプロジェクト](https://github.com/leanprover-community/riemann-hypothesis)**
 
-証明の可読性、数学的抽象化、不要な依存関係の整理に取り組んでいます。 · [私の PR](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3ALiangebra)
+提示された形式化証明を検討するコミュニティ活動に参加し、Lean の証明の背後にある数学的な構成、不要な仮定や依存関係、理解を助ける抽象化に取り組んでいます。リーマン予想が証明されたと主張するものではありません。 · [私の PR](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3ALiangebra)
+
+**[ゴールドバッハ予想の共同研究](https://github.com/CGandGameEngineLearner/goldbach-proofs)**
+
+最近は強いゴールドバッハ予想の公開共同研究にも参加し、担当する補題に関わる重み付き算術相関、解析的評価に必要な条件、Lean 4 での形式化を検討しています。研究は進行中であり、ここでは公式リポジトリを紹介しています。検証済み証明や認定された貢献を主張するものではありません。 · [研究台](https://www.movan.tech/goldbach/)
 
 ### DeepSeek Harness のプラグイン開発
 
@@ -87,15 +93,15 @@
 
 **[Green Electricity SG-ABM](https://github.com/Liangebra/green-electricity-SGABM)**
 
-グリーン電力市場のエージェントベースモデル。
+グリーン電力市場における政策協調のシミュレーションです。Stackelberg ゲーム、異質なエージェント、市場清算、政府の適応的意思決定を組み合わせ、シナリオ比較、感度分析、アブレーション分析、図表の再現用スクリプトを収録しています。
 
 **[MathModelEvaluator](https://github.com/Liangebra/MathModelEvaluator)**
 
-数学モデリングの問題を解いたときに作った評価ツール。
+数学モデリング競技の問題から生まれた評価ツールです。論文の構成、論理、方法、独創性、形式に関する22指標を抽出し、エントロピー・CRITIC の組合せ重み付けと TOPSIS で評価します。AI による文章生成の傾向を調べる統計指標もありますが、著者の判定を目的とするものではありません。
 
 **[NuBook](https://github.com/Liangebra/Nubook)**
 
-自作のシンプルな Android 家計簿アプリ。
+Kotlin、MVVM、Room を用いたシンプルなオフライン Android 家計簿です。金額欄への数式入力、テーマカラーの変更、CSV・JSON・JSONL の入出力に対応し、アカウント登録やクラウドに依存しない記録を目指しています。
 
 興味のあるプロジェクトがあれば、Issue や Discussion で気軽に話しかけてください。Lean や型理論、数学言語に関心のある方とも交流できたら嬉しいです。
 

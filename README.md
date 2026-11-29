@@ -42,7 +42,9 @@ These days I've been working on LeanDuet and contributing to Lean projects. Some
 
 I started this project because I wanted to write mathematics naturally while still being able to work with Lean. The difficult part, I think, is not just translating sentences into code, but understanding what mathematical structure both expressions refer to.
 
-The idea is to let the two expressions share a mathematical structure and allow edits on either side. There is still quite a lot to do.
+The idea is to let the two expressions share a mathematical structure and allow edits on either side. LeanDuet explores bidirectional mathematical exposition and formal proofs through scoped mathematical objects, typed contexts and dependency-aware editing, rather than treating proof writing as an automatic theorem-proving problem. It is still an early research workbench.
+
+Anyone interested in mathematical language, Lean, type theory or editor design is welcome to join in. Mathematical examples, criticism of the underlying ideas, translations, bug reports and code contributions are all welcome; you don't have to be a Lean expert to get involved.
 
 [Try it](https://liangebra.github.io/leanduet/) / [Research notes](https://github.com/Liangebra/leanduet/blob/main/docs/RESEARCH.md) / [Discussions](https://github.com/Liangebra/leanduet/discussions)
 
@@ -52,11 +54,15 @@ The idea is to let the two expressions share a mathematical structure and allow 
 
 **[Computational Metaknowledge](https://github.com/Liangebra/computational-metaknowledge)**
 
-Computability and what an agent can know. · [Paper](https://github.com/Liangebra/computational-metaknowledge/blob/main/paper/ResearchReport.pdf)
+A study of the computability of knowledge: when an observation determines a fact, how much of the knowable domain can be covered by sound certificates, and the complexity of knowing another observer's ignorance. The repository contains the research report, partial Lean formalizations and finite examples. · [Paper](https://github.com/Liangebra/computational-metaknowledge/blob/main/paper/ResearchReport.pdf)
 
 **[Riemann Hypothesis community project](https://github.com/leanprover-community/riemann-hypothesis)**
 
-Work on proof readability, mathematical abstraction and redundant dependencies in the Lean community project. · [My PRs](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3ALiangebra)
+I take part in the community's effort to inspect the proposed formalization, focusing on the mathematical narrative behind Lean proofs, unnecessary assumptions and dependencies, and abstractions that make the arguments easier to examine. This is work on the community project, not a claim that the Riemann hypothesis has been proved. · [My PRs](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3ALiangebra)
+
+**[Goldbach conjecture — Open Conjecture Platform](https://github.com/CGandGameEngineLearner/goldbach-proofs)**
+
+I have recently been working on a lemma in the collaborative research on the strong Goldbach conjecture. My current focus is on weighted arithmetic correlations, the assumptions needed for analytic estimates, and how to express them rigorously in Lean 4. This work is ongoing; I am linking to the official collaboration repository rather than claiming an accepted proof or credited contribution. · [Research desk](https://www.movan.tech/goldbach/)
 
 ### DeepSeek Harness plugin contributions
 
@@ -87,15 +93,15 @@ I develop plugins for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek
 
 **[Green Electricity SG-ABM](https://github.com/Liangebra/green-electricity-SGABM)**
 
-An agent-based model of the green electricity market.
+A simulation of policy coordination in green electricity markets, combining a Stackelberg framework with heterogeneous agents, market clearing and adaptive government decisions. The repository includes the simulation engine, scenario comparisons, sensitivity and ablation studies, and scripts for reproducing the figures.
 
 **[MathModelEvaluator](https://github.com/Liangebra/MathModelEvaluator)**
 
-A tool that grew out of a mathematical modeling problem.
+A tool that grew out of a mathematical modeling competition problem. It extracts 22 indicators of paper structure, reasoning, methods, originality and presentation, then combines entropy–CRITIC weighting with TOPSIS for evaluation. Its additional text-statistics module offers exploratory AI-writing signals, not definitive authorship judgments.
 
 **[NuBook](https://github.com/Liangebra/Nubook)**
 
-A small Android bookkeeping app.
+A small offline Android bookkeeping app built with Kotlin, MVVM and Room. It lets me enter arithmetic expressions directly as amounts, customize the interface's colors, and import or export records as CSV, JSON or JSONL. The aim is a simple local ledger whose data remains accessible without an account or cloud service.
 
 If you're interested in any of these, feel free to open an issue or discussion. I'd also like to hear from people interested in Lean, type theory or mathematical language.
 

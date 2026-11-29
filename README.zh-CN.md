@@ -42,7 +42,9 @@
 
 做这个项目最初是想看看能否让数学家直接用平时写数学的方式去使用 Lean。但我觉得比较困难的其实不只是语言的翻译，而是如何理解这两种语言所表达的数学结构。
 
-目前的想法是让它们共用一个数学语义结构，并允许从两边进行修改。这个项目还有很多地方没有解决。
+目前的想法是让它们共用一个数学语义结构，并允许从两边进行修改。我们希望通过数学对象的身份、证明作用域、类型与依赖关系，探索传统数学语言与 Lean 证明的双向转换，而不只是做一个自动定理证明工具。现在仍然处于研究与开发阶段。
+
+很欢迎对数学语言、Lean、类型论或编辑器设计感兴趣的朋友一起参与。无论是提供数学案例、讨论理论问题、完善翻译、反馈问题，还是直接贡献代码，都很有价值，不一定要有丰富的 Lean 使用经验。
 
 [在线体验](https://liangebra.github.io/leanduet/) / [研究笔记](https://github.com/Liangebra/leanduet/blob/main/docs/RESEARCH.md) / [讨论](https://github.com/Liangebra/leanduet/discussions)
 
@@ -52,11 +54,15 @@
 
 **[Computational Metaknowledge](https://github.com/Liangebra/computational-metaknowledge)**
 
-之前做的一个关于可计算性及 Agent 能够知道什么的研究。 · [论文](https://github.com/Liangebra/computational-metaknowledge/blob/main/paper/ResearchReport.pdf)
+一个关于知识的可计算性的研究，讨论何时一个观测能够确定某个事实、可靠证书能够覆盖多大的可知范围，以及粗粒度观察者知道另一观察者无知的计算复杂性。仓库包含研究报告、部分 Lean 形式化结果与有限实例检验。 · [论文](https://github.com/Liangebra/computational-metaknowledge/blob/main/paper/ResearchReport.pdf)
 
 **[黎曼猜想社区项目](https://github.com/leanprover-community/riemann-hypothesis)**
 
-主要在做一些证明可读性、数学抽象及冗余依赖方面的工作。 · [我的 PR](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3ALiangebra)
+参与社区对所提出的形式化证明的审查，主要关注 Lean 证明背后的数学叙事、无必要的假设与依赖，以及有助于理解证明的数学抽象。这是对社区项目的贡献，并不意味着黎曼猜想已经得到证明。 · [我的 PR](https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3ALiangebra)
+
+**[哥德巴赫猜想开放协作研究](https://github.com/CGandGameEngineLearner/goldbach-proofs)**
+
+最近也在参与强哥德巴赫猜想的开放协作研究，目前围绕所认领引理中的加权算术相关性、解析估计所需的条件及其 Lean 4 形式化展开探索。研究仍在进行中，这里链接的是官方协作仓库，不代表已经提交了通过核验的证明或取得了榜单贡献。 · [研究台](https://www.movan.tech/goldbach/)
 
 ### DeepSeek Harness 插件生态
 
@@ -87,15 +93,15 @@
 
 **[Green Electricity SG-ABM](https://github.com/Liangebra/green-electricity-SGABM)**
 
-绿电市场的多智能体仿真模型。
+一个用于研究绿电市场政策协同的仿真模型，将 Stackelberg 博弈、异质智能体、市场出清与政府适应性决策结合起来。仓库包含仿真引擎、政策情景比较、敏感性与消融分析，以及可复现的绘图脚本。
 
 **[MathModelEvaluator](https://github.com/Liangebra/MathModelEvaluator)**
 
-之前做一道数模题时觉得这个东西挺有意思，就单独做成了工具。
+之前做一道数模竞赛题时觉得这个东西挺有意思，就单独做成了工具。它从结构、逻辑、方法、创新和规范性五个维度提取 22 项论文指标，通过熵权–CRITIC 组合赋权与 TOPSIS 进行综合评价，也提供文本统计特征分析，用于辅助观察 AI 写作痕迹，而不是判定作者身份。
 
 **[NuBook](https://github.com/Liangebra/Nubook)**
 
-一个自己做的极简 Android 记账本。
+一个自己做的极简离线 Android 记账本，基于 Kotlin、MVVM 与 Room。支持直接输入算式作为金额、自定义主题配色，以及 CSV、JSON、JSONL 导入导出。我希望它只是一个简单、安静的记账工具，不需要注册账号，也不依赖云端服务。
 
 如果对这些项目感兴趣，可以直接在对应仓库里提 Issue 或发起讨论。也很希望能和对 Lean、类型论或者数学语言感兴趣的朋友交流。
 
